@@ -1,0 +1,41 @@
+# ============================================
+# Unity UPM-style project .gitignore
+# ============================================
+
+# ── Unity generated (Library / Build) ──────────────────
+Library/
+Temp/
+Logs/
+
+# ── IDE & editor junk ──────────────────────────────────
+.idea/          # JetBrains Rider
+.vscode/        # VS Code
+
+*.user          # Visual Studio user file
+*.suo           # Visual Studio solution user options
+*.sln
+*.slnx
+*.csproj
+*.csproj.user
+*.props
+*.filters
+*.pidb
+
+*.DotSettings.user
+.vs/
+
+# ── OS junk ────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# ── Per-user settings ──────────────────────────────────
+UserSettings/Layouts/
+UserSettings/SearchIndex/
+
+# ── Obj files ─────────────────────────────────────────
+obj/
+
+# ── Per-user per-project Unity preferences ───────────
+# Uncomment if you want to keep editor prefs:
+# UserSettings/Editor/PerProjectUserPreferences.txt
